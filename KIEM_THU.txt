@@ -1,0 +1,43 @@
+﻿SMART 3D CONVERTER v0.10.1 BETA — NHẬT KÝ SPP
+
+Đã biên dịch ứng dụng Windows x64. Đã chạy mã xử lý hàng đợi với engine
+và khung nhật ký mô phỏng bằng .NET 8 cho cả tiếng Việt và tiếng Anh.
+Mỗi lượt có 6 đầu vào gồm 3 trường hợp cảnh báo. Mỗi trường hợp này ghi
+một dòng đỏ và tự tiếp tục. 5 bản sao được tạo, 1 đầu vào không hỗ trợ bị
+bỏ qua. Đã kiểm tra các bản gốc còn nguyên, các dòng sau dùng màu mặc định.
+Chưa chạy giao diện trực tiếp trên Windows hoặc kiểm thử bằng Painter.
+Engine SPP và mã chuyển đổi ZTL giữ nguyên từ v0.10.
+
+Kết quả phiên bản trước
+
+SMART 3D CONVERTER v0.10 BETA — KẾT QUẢ THỬ NGHIỆM
+
+Đã biên dịch ứng dụng Windows x64 cho .NET Framework 4.8.
+Đã chạy cùng mã nguồn engine ZTL bằng .NET 8 trên Linux.
+Chưa chạy giao diện Windows hoặc mở kết quả trong ZBrush 2020 tại đây.
+
+FILE THẬT
+• So với bản v0.9, 11 lần chuyển về 2020 cho kết quả giống từng byte.
+  Gồm DemoSoldier và Sphere3D 2021, 2022, 2023, Santa 2021 (97 nhóm Mesh),
+  Storm Chaser 2023 (44 nhóm Mesh), DemoSoldier, Folder và Sculpting Layer 2027.
+• Bộ đối chiếu riêng gồm 18 file, có một số mẫu trùng nhóm trên.
+  Kết quả đối chiếu trực tiếp với các bản tham chiếu đã lưu, bao gồm hai
+  bản phục hồi USAesthetics và Foalvipstore. Cùng dữ liệu chưa chứng minh
+  mọi chi tiết hiển thị đúng trong ZBrush.
+
+DỮ LIỆU MÔ PHỎNG
+• 15 biến thể từ 5 mẫu 2023/2027. Thay thông tin phiên bản, mã Mesh và
+  vùng chứa SubTool để kiểm thử ba đường chuyển 2024, 2025, 2026 → 2020.
+  15 kết quả trùng từng byte với kết quả 2020 của các mẫu nền.
+  Đã thử từ chối file bị cắt và đích không hỗ trợ.
+• 3 biến thể bổ sung thay độ dài phần đầu Mesh lần lượt 8, 20 và 32 byte.
+  Mỗi bản xuất khớp 55 khối thuộc 11 Mesh chính và trùng file đối chiếu.
+  Đã thử từ chối ghi đè file có sẵn.
+• 6 biến thể từ DemoSoldier và Sphere3D 2021–2023 chứa metadata Mesh lạ.
+  Bật Ưu tiên xuất thì phục hồi được, tắt thì dừng. Kiểm tra cả trường hợp
+  SubTool không có danh sách texture riêng.
+
+GIỚI HẠN
+Chưa có ZTL native 2024, 2025, 2026 để xác nhận bố cục thực tế của ba đời này.
+Các phép thử mô phỏng xác nhận hành vi của mã với dữ liệu đã dựng.
+Cần mở bản sao trong ZBrush 2020 để xác nhận khả năng đọc và chất lượng.

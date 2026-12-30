@@ -1,0 +1,62 @@
+﻿SMART 3D CONVERTER v0.10.1 BETA
+Windows x64 · Offline · VN / EN
+
+CÀI ĐẶT
+Giải nén toàn bộ ZIP vào thư mục mới và mở Smart 3D Converter.exe.
+Windows cần .NET Framework 4.8. Giữ thư mục engine và knowledge bên cạnh EXE.
+Tool lưu thành bản sao. Nếu tên đã tồn tại, tool tự thêm số thứ tự.
+
+ZBRUSH — CHUYỂN VỀ 2020
+1. Vào tab ZBrush, kéo thả một hoặc nhiều file .ztl.
+2. Chọn phiên bản đích 2020. Giữ “Ưu tiên xuất” bật để tự thử phục hồi.
+3. Chọn thư mục lưu hoặc giữ tùy chọn lưu cạnh file gốc. Bấm CONVERT ZTL.
+4. Nhấp đúp dòng đã xuất để tới thư mục. Lưu công việc đang mở trước khi thử
+   bản sao trong ZBrush 2020. Kiểm tra từng SubTool, hình dáng, các cấp chia
+   lưới, tên, Folder, Layer, mask, Polypaint, UV và texture rồi Save As.
+
+PHẠM VI
+• 2021, 2022, 2023 → 2020 dùng cách chuyển cũ trước. Nếu gặp cấu trúc lạ,
+  tool có thể thử phục hồi theo từng Mesh và SubTool.
+• 2024, 2025, 2026 → 2020 đang thử nghiệm, chỉ có dữ liệu mô phỏng.
+  Tool đọc thông tin phiên bản bên trong ZTL và kiểm tra bố cục từng khối.
+  Đổi tên file không thay đổi phiên bản. Với ba đời này chỉ chọn đích 2020.
+• 2027 → 2020 giữ quy trình chuyển và tự phục hồi của bản trước.
+  Nếu chọn đích 2024–2026 cho nguồn 2027, kết quả dùng định dạng 2023.
+• Chỉ nhận ZTL, không nhận ZPR. Không cần file mẫu đi kèm hoặc gửi JSON.
+
+ĐỌC KẾT QUẢ
+• Cần kiểm tra / Unverified (_UNVERIFIED) áp dụng cho mọi bản xuất từ nguồn
+  2024–2026 và bản phục hồi có rủi ro cao. ZBrush có thể báo lỗi khi mở.
+• Phục hồi / Recovery (_RECOVERY) có thể thiếu phần mở rộng, map hoặc Mesh lồng.
+• Cần test / Verify (_EXPERIMENTAL) là kết quả thử nghiệm theo cấu trúc đã biết.
+• Các trạng thái đã xuất chỉ cho biết tool đã ghi file. Chưa có xác nhận tự động
+  về khả năng mở trong ZBrush. Bản sao có thể thiếu chi tiết, Layer, tên hoặc
+  Folder. Tên được dựng lại có dạng Recovered_001. Giữ file gốc để đối chiếu.
+• Xem nhật ký hoặc bật báo cáo tương thích để đọc recovery_omissions nếu có.
+  Tắt “Ưu tiên xuất” để bỏ qua bước phục hồi. File bị cắt, thiếu dữ liệu Mesh
+  chính, có cấu trúc chưa nhận diện hoặc ổ đĩa thiếu chỗ vẫn có thể không xuất được.
+
+HỌC CẤU TRÚC (TÙY CHỌN)
+Nút này dùng cặp ZTL native của cùng model được lưu trong 2027, 2023 hoặc
+2022 và 2020. Chỉ dùng nếu cần thêm quy tắc metadata. Không dùng file đã
+chuyển đổi làm mẫu native. Các quy tắc cá nhân được lưu cục bộ trong
+%LOCALAPPDATA%\SmartSPPConverter\ZTLKnowledge_v1\rules.
+Thư mục knowledge đi kèm chứa bốn quy tắc mẫu.
+
+SUBSTANCE PAINTER
+Chọn đích rồi bấm CONVERT SPP. Khi có nguy cơ mất dữ liệu chỉnh sửa hoặc
+thiếu raster dự phòng, nhật ký sẽ hiển thị một dòng đỏ kèm tên file và phiên
+bản. Tool tự tiếp tục tạo bản sao, không cần bấm xác nhận. File không có
+đường hạ cấp phù hợp vẫn được bỏ qua. Kiểm tra bản sao trong Painter đích.
+Dấu X bỏ file khỏi hàng chờ. Engine Universal SPP v0.1.17 (MIT).
+
+QUICK START
+SPP compatibility warnings appear in red in the log. Conversion continues automatically.
+Extract the entire ZIP, launch Smart 3D Converter.exe and select ZBrush.
+Add ZTL files, choose 2020 and leave Best effort enabled to attempt recovery.
+Click CONVERT ZTL. Originals are preserved. Save work before loading any copy.
+For 2024–2026 sources, only 2020 is available, tested on simulations only.
+_UNVERIFIED copies may lose details or fail to load. Check all SubTools,
+subdivision levels, layers and maps in ZBrush before saving a new version.
+
+Không liên kết với Maxon hoặc Adobe.

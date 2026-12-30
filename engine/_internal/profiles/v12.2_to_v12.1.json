@@ -1,0 +1,36 @@
+{
+  "from": "12.2",
+  "to": "12.1",
+  "_comment": "Decal-hit compatibility from the reported 12.2 changes and member layouts observed in a native 12.1.2 project. v12.1_schema.json is v12_schema.json plus the 12.1 member changes seen in native v12.1.0/v12.1.4 projects, so every 12.1 type is projected and required members are synthesized from v12_defaults.json. Matrix reconstruction assumes column-major projection * view. Validate against a real 12.2 project before release.",
+  "source_format": "registry",
+  "target_format": "registry",
+  "target_max_data_version": 91,
+  "data_version_map": {
+    "baking/baking.ini": 24,
+    "editor/camera.ini": 2,
+    "editor/colorprofile.ini": 0,
+    "editor/iraysettings2.ini": 2,
+    "editor/layersstackstate2.bin": 2,
+    "editor/posteffects.ini": 9,
+    "editor/viewersettings2.ini": 30,
+    "paint/default_material.bin": 91,
+    "paint/document.bin": 91
+  },
+  "field_value_transform": {
+    "DataDecalHitRect.projectionMatrix": { "op": "legacy_decal_projection" },
+    "DataDecalHitPunctual.projectionMatrix": { "op": "legacy_decal_projection" }
+  },
+  "blacklist": [
+    "DataDecalHitRect.flags",
+    "DataDecalHitRect.restrictToQuads",
+    "DataDecalHitRect.collisionMode",
+    "DataDecalHitRect.occlusionCulling",
+    "DataDecalHitRect.paintThrough",
+    "DataDecalHitPunctual.flags",
+    "DataDecalHitPunctual.restrictToQuads",
+    "DataDecalHitPunctual.collisionMode",
+    "DataDecalHitPunctual.occlusionCulling"
+  ],
+  "schema_file": "v12.1_schema.json",
+  "defaults_file": "v12_defaults.json"
+}

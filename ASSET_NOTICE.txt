@@ -1,0 +1,5 @@
+Product icons identify file types only; brands belong to their respective owners.
+Substance 3D Painter icon: https://brandlogo.org/adobe-substance-3d-painter-logo/2787/
+ZBrush icon: https://commons.wikimedia.org/wiki/File:ZBrush_icon_new.svg
+Embedded in the executable; no external image requests at runtime.
+Logo Smart Converter: previous custom Smart SPP Converter logo.
